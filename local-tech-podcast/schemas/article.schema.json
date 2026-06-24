@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "article.schema.json",
+  "type": "object",
+  "required": ["source_id", "url", "title", "extraction"],
+  "properties": {
+    "source_id": {"type": "string"},
+    "url": {"type": "string", "format": "uri"},
+    "title": {"type": "string"},
+    "published_at": {"type": ["string", "null"], "format": "date-time"},
+    "extraction": {
+      "type": "object",
+      "required": ["status", "method", "text", "word_count", "error"],
+      "properties": {
+        "status": {"enum": ["success", "failed", "partial"]},
+        "method": {"type": "string"},
+        "text": {"type": ["string", "null"]},
+        "word_count": {"type": "integer", "minimum": 0},
+        "language": {"type": ["string", "null"]},
+        "error": {"type": ["string", "null"]}
+      }
+    },
+    "metadata": {"type": "object"}
+  }
+}

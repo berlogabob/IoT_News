@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "claims.schema.json",
+  "type": "object",
+  "required": ["news_date", "claims"],
+  "properties": {
+    "news_date": {"type": "string", "format": "date"},
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "source_id",
+          "claim_text",
+          "claim_type",
+          "source_url",
+          "source_backed",
+          "corroborated",
+          "verification_status",
+          "safe_script_wording"
+        ],
+        "properties": {
+          "claim_id": {"type": "string"},
+          "source_id": {"type": "string"},
+          "claim_text": {"type": "string"},
+          "claim_type": {
+            "enum": [
+              "numeric",
+              "product_release",
+              "research_result",
+              "investment",
+              "regulation",
+              "security",
+              "opinion",
+              "interpretation"
+            ]
+          },
+          "source_url": {"type": "string", "format": "uri"},
+          "source_backed": {"type": "boolean"},
+          "corroborated": {"type": "boolean"},
+          "verification_status": {"enum": ["source_backed", "source_backed_only", "corroborated", "unclear", "reject"]},
+          "safe_script_wording": {"type": "string"},
+          "notes": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

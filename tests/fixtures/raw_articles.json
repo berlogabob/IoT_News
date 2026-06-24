@@ -1,0 +1,34 @@
+[
+  {
+    "title": "AI model reaches edge devices",
+    "summary": "A compact artificial intelligence model now runs directly on constrained edge hardware while preserving useful accuracy and reducing network traffic for deployed systems.",
+    "link": "https://example.com/ai-edge",
+    "source": "VentureBeat AI",
+    "source_id": "venturebeat_ai",
+    "category": "ai"
+  },
+  {
+    "title": "  AI MODEL reaches   edge devices ",
+    "summary": "Duplicate title with different spacing and case.",
+    "link": "https://example.com/duplicate",
+    "source": "TechCrunch AI",
+    "source_id": "techcrunch_ai",
+    "category": "ai"
+  },
+  {
+    "title": "Industrial sensors improve maintenance",
+    "summary": "Industrial sensor deployments are combining vibration measurements, local processing, and maintenance schedules to identify equipment problems before expensive failures occur.",
+    "link": "",
+    "source": "IoT Business News",
+    "source_id": "iot_business_news",
+    "category": "iot"
+  },
+  {
+    "title": "Unknown short item",
+    "summary": "Short.",
+    "link": "https://example.com/short",
+    "source": "IoT Business News",
+    "source_id": "iot_business_news",
+    "category": "iot"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_content.schema.json",
+  "title": "IoT News Episode Content",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id",
+    "news_date",
+    "status",
+    "title",
+    "summary_200_words",
+    "tags",
+    "cover",
+    "items"
+  ],
+  "properties": {
+    "episode_id": {"type": "string", "minLength": 1},
+    "news_date": {"type": "string", "minLength": 1},
+    "status": {"enum": ["ready", "no_new_items"]},
+    "title": {"type": "string", "minLength": 1},
+    "summary_200_words": {"type": "string", "minLength": 1},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "skipped_repeat_count": {"type": "integer", "minimum": 0},
+    "skipped_repeats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "title", "previous_episode_ids"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "title": {"type": "string"},
+          "previous_episode_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "cover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["placeholder", "prompt", "source_images"],
+      "properties": {
+        "placeholder": {"type": "string"},
+        "prompt": {"type": "string"},
+        "source_images": {"type": "array", "items": {"type": "string"}},
+        "downloaded_source_images": {"type": "array", "items": {"type": "string"}},
+        "generated_cover": {"type": "string"},
+        "archive_cover": {"type": "string"},
+        "cover_source": {"enum": ["source_images", "placeholder"]}
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/item"}
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "fingerprint",
+        "title_key",
+        "topic_key",
+        "title",
+        "url",
+        "source",
+        "category",
+        "proof_links",
+        "tags",
+        "entities",
+        "memory_status",
+        "previous_episode_ids",
+        "short_summary",
+        "cleaned_text",
+        "tts_text",
+        "image_candidates"
+      ],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1},
+        "fingerprint": {"type": "string", "minLength": 1},
+        "title_key": {"type": "string"},
+        "topic_key": {"type": "string"},
+        "title": {"type": "string", "minLength": 1},
+        "url": {"type": "string"},
+        "source": {"type": "string"},
+        "category": {"type": "string"},
+        "proof_links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "url", "source"],
+            "properties": {
+              "title": {"type": "string"},
+              "url": {"type": "string"},
+              "source": {"type": "string"}
+            }
+          }
+        },
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "entities": {"type": "array", "items": {"type": "string"}},
+        "memory_status": {"enum": ["new", "repeat", "follow_up"]},
+        "previous_episode_ids": {"type": "array", "items": {"type": "string"}},
+        "short_summary": {"type": "string"},
+        "cleaned_text": {"type": "string", "minLength": 1},
+        "tts_text": {"type": "string", "minLength": 1},
+        "image_candidates": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_plan.schema.json",
+  "type": "object",
+  "required": [
+    "episode_id",
+    "news_date",
+    "title",
+    "hosts",
+    "guest",
+    "main_topic",
+    "main_story",
+    "short_news",
+    "episode_structure"
+  ],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "news_date": {"type": "string", "format": "date"},
+    "title": {"type": "string"},
+    "target_duration_min": {"type": "integer", "minimum": 20, "maximum": 30},
+    "hosts": {
+      "type": "array",
+      "prefixItems": [
+        {"const": "host_maksim"},
+        {"const": "host_anna"}
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "guest": {"type": "string"},
+    "main_topic": {"type": "string"},
+    "main_story": {
+      "type": "object",
+      "required": ["source_id", "title", "url", "reason_for_selection"]
+    },
+    "short_news": {"type": "array", "maxItems": 3},
+    "episode_structure": {"type": "array", "minItems": 5}
+  }
+}

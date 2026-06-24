@@ -1,0 +1,121 @@
+{
+  "episode_id": "tts-ab-001",
+  "language": "ru",
+  "title": "A/B тест голосов IoT News",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "segments": [
+    {
+      "segment_id": "tts_ab",
+      "title": "Десять реплик для сравнения TTS",
+      "lines": [
+        {
+          "line_id": "line_001",
+          "speaker": "host_maksim",
+          "text": "Здравствуйте. Это короткий A/B тест голосов для IoT News: один и тот же текст пойдёт через разные TTS движки.",
+          "pause_after_ms": 350,
+          "source_ids": []
+        },
+        {
+          "line_id": "line_002",
+          "speaker": "host_anna",
+          "text": "Начнём с новостей про устройства на периферии: производители переносят обработку данных ближе к датчикам, чтобы снизить задержку и трафик.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_edge_ai"
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "speaker": "expert_ai",
+          "text": "Для голосового теста здесь важны три вещи: как модель произносит IoT и AI, держит ли темп, и не ломается ли на технических терминах.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_edge_ai"
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "speaker": "host_maksim",
+          "text": "Вторая тема — промышленный интернет вещей. Компании хотят видеть состояние оборудования в реальном времени, но цена ошибки в таких системах остаётся высокой.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_industrial_iot"
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "speaker": "host_anna",
+          "text": "Поэтому в выпуске нам нужен спокойный голос: без рекламного пафоса, но с ясным акцентом на рисках, надёжности и эксплуатации.",
+          "pause_after_ms": 250,
+          "source_ids": [
+            "source_industrial_iot"
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "speaker": "expert_ai",
+          "text": "Если Edge звучит быстрее, а Qwen естественнее держит паузы, это будет слышно именно на таких длинных инженерных фразах.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_tts_eval"
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "speaker": "host_maksim",
+          "text": "Третья проверка — имена и аббревиатуры: Wi-Fi, API, GPU, OpenAI и GitHub должны звучать одинаково понятно в обеих версиях.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_tts_eval"
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "speaker": "host_anna",
+          "text": "Отдельно слушаем артефакты: металлические хвосты, неверные ударения, внезапные паузы и разный уровень громкости между репликами.",
+          "pause_after_ms": 300,
+          "source_ids": [
+            "source_tts_eval"
+          ]
+        },
+        {
+          "line_id": "line_009",
+          "speaker": "expert_ai",
+          "text": "Финальный критерий простой: выбранный голос должен выдержать весь выпуск без ручного ремонта аудио после генерации.",
+          "pause_after_ms": 350,
+          "source_ids": [
+            "source_tts_eval"
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "speaker": "host_maksim",
+          "text": "На этом тестовый сценарий завершён. Теперь можно рендерить Edge и Qwen с одинаковым текстом и сравнивать результат.",
+          "pause_after_ms": 0,
+          "source_ids": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "source_edge_ai",
+      "title": "Edge AI processing context",
+      "url": "https://example.com/edge-ai-processing"
+    },
+    {
+      "source_id": "source_industrial_iot",
+      "title": "Industrial IoT monitoring context",
+      "url": "https://example.com/industrial-iot-monitoring"
+    },
+    {
+      "source_id": "source_tts_eval",
+      "title": "TTS evaluation checklist",
+      "url": "https://example.com/tts-evaluation"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "script": "host_consistency_script.json",
+  "schema": "schemas/episode_script.schema.json",
+  "generator": "manual smoke",
+  "valid": true,
+  "approval_required": true,
+  "approved": true,
+  "errors": []
+}

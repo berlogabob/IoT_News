@@ -1,0 +1,28 @@
+# News Sources Configuration
+
+sources:
+  - id: arxiv
+    type: arxiv
+    enabled: true
+    query_topics: [ai, edge, iot, smart_agriculture]
+    api_key: null
+    
+  - id: rss_blogs
+    type: rss
+    enabled: true
+    feeds: []
+    
+  - id: reddit
+    type: reddit
+    enabled: false
+    reason: "Enable only after a stable collection method is configured."
+    
+  - id: x
+    type: x
+    enabled: false
+    reason: "Requires explicit access/setup; not required for MVP."
+    
+  - id: polymarket
+    type: web_or_api
+    enabled: false
+    reason: "Potential trend signal; not a reliable primary news source for MVP."

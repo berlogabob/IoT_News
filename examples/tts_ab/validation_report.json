@@ -1,0 +1,9 @@
+{
+  "script": "episode_script.json",
+  "schema": "../../schemas/episode_script.schema.json",
+  "generator": "manual A/B fixture",
+  "valid": true,
+  "approval_required": true,
+  "approved": true,
+  "errors": []
+}

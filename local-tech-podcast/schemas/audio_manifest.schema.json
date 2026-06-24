@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "audio_manifest.schema.json",
+  "type": "object",
+  "required": ["episode_id", "version", "tts_provider", "tts_model", "items"],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "version": {"type": "string"},
+    "tts_provider": {"enum": ["qwen", "moss"]},
+    "tts_model": {"type": "string"},
+    "generation_started_at": {"type": "string", "format": "date-time"},
+    "generation_finished_at": {"type": ["string", "null"], "format": "date-time"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "line_id",
+          "speaker",
+          "text",
+          "wav_path",
+          "generation_status",
+          "retry_count"
+        ],
+        "properties": {
+          "line_id": {"type": "string"},
+          "speaker": {"type": "string"},
+          "text": {"type": "string"},
+          "wav_path": {"type": "string"},
+          "duration_sec": {"type": ["number", "null"], "minimum": 0},
+          "generation_status": {"enum": ["pending", "success", "failed", "skipped"]},
+          "retry_count": {"type": "integer", "minimum": 0},
+          "error": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

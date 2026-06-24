@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ranked_news.schema.json",
+  "type": "object",
+  "required": ["news_date", "items"],
+  "properties": {
+    "news_date": {"type": "string", "format": "date"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "rank",
+          "title",
+          "url",
+          "score",
+          "relevance_score",
+          "novelty_score",
+          "discussion_value_score"
+        ],
+        "properties": {
+          "source_id": {"type": "string"},
+          "rank": {"type": "integer"},
+          "title": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "score": {"type": "number", "minimum": 0, "maximum": 100},
+          "relevance_score": {"type": "number", "minimum": 0, "maximum": 100},
+          "novelty_score": {"type": "number", "minimum": 0, "maximum": 100},
+          "discussion_value_score": {"type": "number", "minimum": 0, "maximum": 100},
+          "selected": {"type": "boolean"},
+          "reason_for_selection": {"type": "string"},
+          "topics": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

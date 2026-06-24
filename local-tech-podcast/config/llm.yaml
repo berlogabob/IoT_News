@@ -1,0 +1,14 @@
+# Local LLM Configuration
+
+llm:
+  provider: openai_compatible
+  base_url: "http://127.0.0.1:11434/v1"
+  model: "qwen-3"
+  timeout_sec: 240
+  temperature:
+    summarize: 0.2
+    claims: 0.1
+    ranking: 0.2
+    planning: 0.4
+    script: 0.65
+    validation: 0.1

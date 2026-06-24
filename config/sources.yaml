@@ -1,0 +1,24 @@
+sources:
+  - id: iot_business_news
+    label: IoT Business News
+    url: https://iotbusinessnews.com/feed/
+    category: iot
+    limit: 5
+    timeout_sec: 30
+    enabled: true
+
+  - id: venturebeat_ai
+    label: VentureBeat AI
+    url: https://venturebeat.com/category/ai/feed/
+    category: ai
+    limit: 20
+    timeout_sec: 30
+    enabled: true
+
+  - id: techcrunch_ai
+    label: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: ai
+    limit: 15
+    timeout_sec: 30
+    enabled: true

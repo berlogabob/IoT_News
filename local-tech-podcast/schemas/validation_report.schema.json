@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "validation_report.schema.json",
+  "type": "object",
+  "required": ["episode_id", "status", "checks", "warnings", "errors"],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "status": {"enum": ["pass", "fail"]},
+    "checks": {
+      "type": "object",
+      "required": [
+        "valid_json",
+        "valid_speakers",
+        "only_one_guest",
+        "all_claims_have_safe_wording",
+        "line_length_ok",
+        "duration_in_target_range"
+      ],
+      "additionalProperties": {"type": "boolean"}
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "errors": {"type": "array", "items": {"type": "string"}}
+  }
+}

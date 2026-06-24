@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071714"/>
+      <stop offset="0.48" stop-color="#12352f"/>
+      <stop offset="1" stop-color="#06110f"/>
+    </linearGradient>
+    <linearGradient id="panelShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00110e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00110e" stop-opacity="0.52"/>
+    </linearGradient>
+    <style>
+      .eyebrow { fill: #7ef7c4; font: 700 34px Georgia, serif; letter-spacing: 8px; }
+      .title { fill: #f4fff8; font: 800 94px Georgia, serif; letter-spacing: -3px; }
+      .summary { fill: #d8f3dc; font: 30px Georgia, serif; opacity: 0.9; }
+      .prompt { fill: #b7d9c7; font: 23px Georgia, serif; opacity: 0.75; }
+      .meta { fill: #10231f; font: 700 28px Georgia, serif; letter-spacing: 3px; }
+      .panelText { fill: #d8f3dc; font: 800 58px Georgia, serif; letter-spacing: 4px; }
+    </style>
+  </defs>
+  <rect width="1400" height="1400" fill="url(#bg)"/>
+  <circle cx="1160" cy="210" r="310" fill="#7ef7c4" opacity="0.08"/>
+  <circle cx="90" cy="1160" r="360" fill="#d8f3dc" opacity="0.06"/>
+  <path d="M80 134 C350 84 560 164 820 112 C1030 70 1160 92 1324 52" stroke="#7ef7c4" stroke-opacity="0.22" stroke-width="4" fill="none"/>
+  <text x="92" y="128" class="eyebrow">IOT NEWS</text>
+  <text x="92" y="250" class="title">Ежедневный обзор IoT и</text>
+  <text x="92" y="362" class="title">AI</text>
+  <rect x="92" y="520" width="1216" height="4" rx="2" fill="#7ef7c4" opacity="0.45"/>
+  <text x="96" y="610" class="summary">For a quarter century, the Google search box has been one</text>
+  <text x="96" y="652" class="summary">of the most recognizable interfaces in computing: a thin</text>
+  <text x="96" y="694" class="summary">white rectangle, a blinking cursor, a few typed words, and</text>
+  <text x="96" y="736" class="summary">a list of blue links. On Tuesday, Google will formally...</text>
+
+  <rect x="130" y="790" width="350" height="300" rx="36" fill="#14342f" stroke="#7ef7c4" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M194 936 H416 M305 830 V1050 M214 1016 L396 856" stroke="#7ef7c4" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+  <text x="305" y="957" text-anchor="middle" class="panelText">IoT</text>
+
+  <rect x="520" y="790" width="350" height="300" rx="36" fill="#14342f" stroke="#7ef7c4" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M584 936 H806 M695 830 V1050 M604 1016 L786 856" stroke="#7ef7c4" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+  <text x="695" y="957" text-anchor="middle" class="panelText">AI</text>
+
+  <rect x="910" y="790" width="350" height="300" rx="36" fill="#14342f" stroke="#7ef7c4" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M974 936 H1196 M1085 830 V1050 M994 1016 L1176 856" stroke="#7ef7c4" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+  <text x="1085" y="957" text-anchor="middle" class="panelText">NEWS</text>
+
+  <rect x="92" y="1134" width="1216" height="76" rx="38" fill="#d8f3dc"/>
+  <text x="124" y="1183" class="meta">2026-06-22 · ai</text>
+  <text x="96" y="1208" class="prompt">IoT News podcast cover</text>
+</svg>

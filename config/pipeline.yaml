@@ -1,0 +1,33 @@
+project:
+  language: ru
+  run_root: data/runs
+
+episode:
+  hosts: [host_maksim, host_anna]
+  default_guest: expert_engineering
+  guest_by_category:
+    ai: expert_ai
+    iot: expert_engineering
+  article_count: 5
+  max_lines: 16
+  max_chars_per_line: 500
+
+llm:
+  provider: openai_compatible
+  base_url: http://127.0.0.1:11434/v1
+  model: hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M
+  timeout_sec: 240
+  temperature: 0.65
+  max_tokens: 4000
+  deterministic_fallback: true
+
+review:
+  required_before_tts: true
+
+memory:
+  enabled: true
+  db_path: data/news_memory.sqlite
+
+archive:
+  copy_mp3: true
+  store_wavs: false

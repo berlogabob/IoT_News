@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sources.schema.json",
+  "type": "object",
+  "required": ["news_date", "items"],
+  "properties": {
+    "news_date": {"type": "string", "format": "date"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "source_type", "title", "url", "published_at", "collection_status"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "source_type": {"type": "string"},
+          "title": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "format": "uri"},
+          "published_at": {"type": ["string", "null"], "format": "date-time"},
+          "authors": {"type": "array", "items": {"type": "string"}},
+          "raw_snippet": {"type": ["string", "null"]},
+          "topic_candidates": {"type": "array", "items": {"type": "string"}},
+          "collection_status": {"enum": ["collected", "failed", "skipped"]},
+          "error": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

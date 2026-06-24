@@ -1,0 +1,47 @@
+# Topics Configuration
+
+topics:
+  ai:
+    label: "AI and local models"
+    keywords: [AI, artificial intelligence, LLM, local model, inference, agent]
+    guest: expert_ai
+    
+  science:
+    label: "Research and evidence"
+    keywords: [paper, preprint, benchmark, dataset, evaluation]
+    guest: expert_science
+    
+  edge:
+    label: "Edge computing"
+    keywords: [edge, edge AI, on-device, embedded inference]
+    guest: expert_engineering
+    
+  iot:
+    label: "IoT and embedded systems"
+    keywords: [IoT, ESP32, embedded, sensor, firmware, microcontroller]
+    guest: expert_engineering
+    
+  smart_agriculture:
+    label: "Smart agriculture and sustainability"
+    keywords: [smart agriculture, precision agriculture, irrigation, soil sensor, sustainability]
+    guest: expert_ecology
+    
+  decentralized_networks:
+    label: "Decentralized networks"
+    keywords: [decentralized, mesh network, peer-to-peer, DePIN, distributed infrastructure]
+    guest: expert_economics
+    
+  design_culture:
+    label: "Design and culture"
+    keywords: [UX, interface, design, creative tools, culture]
+    guest: expert_design
+    
+  psychology:
+    label: "Adoption and behaviour"
+    keywords: [adoption, behavior, trust, workplace, education]
+    guest: expert_psychology
+    
+  history_society:
+    label: "Society and regulation"
+    keywords: [regulation, policy, public impact, society, history]
+    guest: expert_history

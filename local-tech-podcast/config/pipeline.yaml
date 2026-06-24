@@ -1,0 +1,47 @@
+# Pipeline Configuration
+
+project:
+  language: ru
+  timezone: Europe/Moscow
+  run_root: data/runs
+  vault_root: vault
+
+episode:
+  target_duration_min: 20
+  target_duration_max: 30
+  short_news_count: 3
+  main_story_count: 1
+  guest_count: 1
+  hosts: [host_maksim, host_anna]
+
+pipeline:
+  save_every_stage: true
+  require_manual_review_before_tts: true
+  stop_before_tts_if_validation_fails: true
+  version_runs: true
+
+llm:
+  provider: openai_compatible
+  base_url: "http://127.0.0.1:11434/v1"
+  model: "qwen-3"
+  timeout_sec: 240
+  temperature:
+    summarize: 0.2
+    claims: 0.1
+    ranking: 0.2
+    planning: 0.4
+    script: 0.65
+    validation: 0.1
+
+tts:
+  provider: qwen
+  voice_refs_dir: data/voice_refs
+  language: Russian
+  providers:
+    qwen:
+      final_model: "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+      draft_model: "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+      voice_design_model: "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+    moss:
+      model: "OpenMOSS-Team/MOSS-TTS-Nano-100M"
+      status: experimental

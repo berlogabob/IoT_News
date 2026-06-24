@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Data
+data/
+data/runs/
+data/voice_refs/
+*.mp3
+*.wav
+
+# Logs
+logs/
+*.log
+
+# TTS
+tts_models/
+adapters/
+solutions/
+.oder/
+firex_tmp/
+local_models/
+
+# System
+*.pyc
+*.pyo
+*.pyd
+*.exe
+.DS_Store
+
+# Obsidian vault
+vault/
+archive/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.docker/
+
+# Configuration
+.env
+.env.*

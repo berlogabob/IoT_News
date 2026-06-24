@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_script.schema.json",
+  "type": "object",
+  "required": [
+    "episode_id",
+    "language",
+    "title",
+    "hosts",
+    "guest",
+    "estimated_duration_sec",
+    "segments",
+    "sources"
+  ],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "language": {"const": "ru"},
+    "title": {"type": "string"},
+    "hosts": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string"}},
+    "guest": {"type": "string"},
+    "estimated_duration_sec": {"type": "integer", "minimum": 1200, "maximum": 1800},
+    "segments": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["segment_id", "segment_type", "title", "lines"],
+        "properties": {
+          "segment_id": {"type": "string"},
+          "segment_type": {
+            "enum": [
+              "intro",
+              "short_news",
+              "main_story_intro",
+              "guest_discussion",
+              "trend_watch",
+              "watch_next",
+              "outro"
+            ]
+          },
+          "title": {"type": "string"},
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["line_id", "speaker", "text", "emotion", "pace", "pause_after_ms", "source_ids"],
+              "properties": {
+                "line_id": {"type": "string"},
+                "speaker": {"type": "string"},
+                "text": {"type": "string", "minLength": 1, "maxLength": 320},
+                "emotion": {"enum": ["neutral", "calm", "curious", "concerned", "confident", "skeptical", "warm", "summary"]},
+                "pace": {"enum": ["slow", "medium", "fast"]},
+                "pause_after_ms": {"type": "integer", "minimum": 0, "maximum": 3000},
+                "source_ids": {"type": "array", "items": {"type": "string"}}
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {"type": "array"}
+  }
+}

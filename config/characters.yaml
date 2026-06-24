@@ -1,0 +1,171 @@
+tts:
+  provider: qwen
+  model_id: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+  clone_model_id: Qwen/Qwen3-TTS-12Hz-0.6B-Base
+  clone_device: cpu
+  clone_dtype: float32
+  clone_x_vector_only: true
+  device: mps
+  dtype: float16
+  generation:
+    do_sample: true
+    subtalker_dosample: true
+  default_speaker: host_maksim
+  max_chars_per_line: 500
+  speaker_aliases:
+    host_a: host_maksim
+    host_b: host_anna
+  voice_reference_root: qwen3-tts-vd/data/voice_refs
+characters:
+  host_maksim:
+    voice_seed: 1101
+    display_name: "Максим"
+    role: host
+    gender: male
+    age: 35
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/host_maksim_ref.wav
+    voice_description: >
+      Мужчина около тридцати пяти лет. Тёплый баритональный голос средней глубины,
+      спокойная уверенная подача, очень хорошая русская дикция. Речь естественная,
+      разговорная, без театральности. Темп средний, голос комфортный для длительного прослушивания.
+    reference_text: >
+      Здравствуйте. Сегодня мы попробуем спокойно разобраться в теме,
+      вокруг которой обычно слишком много громких заявлений и слишком мало ясных объяснений.
+
+  host_anna:
+    voice_seed: 2202
+    display_name: "Анна"
+    role: host
+    gender: female
+    age: 32
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/host_anna_ref.wav
+    voice_description: >
+      Женщина около тридцати двух лет. Чистый естественный голос среднего регистра,
+      мягкий, но уверенный. Чёткая русская дикция, живая интеллектуальная интонация,
+      лёгкая доброжелательность. Темп немного быстрее среднего.
+    reference_text: >
+      Мне кажется, здесь особенно важно отделить то, что уже действительно работает,
+      от обещаний, которые пока существуют только на уровне красивых презентаций.
+
+  expert_ai:
+    voice_seed: 3303
+    display_name: "Алексей"
+    role: guest
+    topics: [ai, edge]
+    gender: male
+    age: 29
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_ai_ref.wav
+    voice_description: >
+      Мужчина около двадцати девяти лет. Современный ясный голос среднего регистра,
+      быстрый, но разборчивый темп. Аналитичная и увлечённая подача, без высокомерия.
+    reference_text: >
+      Когда мы говорим о современных моделях, важно различать демонстрационный эффект
+      и способность технологии стабильно решать задачу в реальной работе.
+
+  expert_science:
+    display_name: "Ирина"
+    role: guest
+    topics: [science, ai]
+    gender: female
+    age: 40
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_science_ref.wav
+    voice_description: >
+      Женщина около сорока лет. Спокойный чистый голос немного пониженного регистра,
+      точная академическая дикция. Манера речи сдержанная и вдумчивая.
+    reference_text: >
+      В научной работе хороший результат начинается не с красивого вывода,
+      а с правильно поставленного вопроса и честного отношения к данным.
+
+  expert_design:
+    display_name: "Марина"
+    role: guest
+    topics: [design_culture]
+    gender: female
+    age: 37
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_design_ref.wav
+    voice_description: >
+      Женщина около тридцати семи лет. Выразительный тёплый голос среднего регистра,
+      речь образная и наблюдательная, эмоционально живая, но профессиональная.
+    reference_text: >
+      Дизайн никогда не существует отдельно от поведения людей. Даже маленький
+      визуальный выбор способен изменить восприятие всего продукта.
+
+  expert_engineering:
+    display_name: "Сергей"
+    role: guest
+    topics: [iot, edge, smart_agriculture]
+    gender: male
+    age: 48
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_engineering_ref.wav
+    voice_description: >
+      Мужчина около сорока восьми лет. Низкий практичный голос с лёгкой шероховатостью,
+      спокойная приземлённая подача. Говорит размеренно и конкретно.
+    reference_text: >
+      На бумаге такое решение выглядит просто, но в реальном устройстве сразу возникают
+      вопросы питания, охлаждения, надёжности и обслуживания.
+
+  expert_economics:
+    display_name: "Дмитрий"
+    role: guest
+    topics: [economics, decentralized_networks]
+    gender: male
+    age: 42
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_economics_ref.wav
+    voice_description: >
+      Мужчина около сорока двух лет. Ровный профессиональный голос среднего-низкого регистра,
+      уверенная организованная речь, хороший контроль темпа и пауз.
+    reference_text: >
+      Проблема не в том, что технология дорогая сегодня. Вопрос в том, снизится ли её
+      стоимость настолько, чтобы она стала устойчивой бизнес-моделью.
+
+  expert_psychology:
+    display_name: "Елена"
+    role: guest
+    topics: [psychology]
+    gender: female
+    age: 45
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_psychology_ref.wav
+    voice_description: >
+      Женщина около сорока пяти лет. Мягкий спокойный голос среднего регистра,
+      тёплая внимательная интонация. Речь неторопливая, ясная и профессиональная.
+    reference_text: >
+      Люди редко сопротивляются переменам просто из упрямства. Чаще они пытаются
+      сохранить ощущение контроля в ситуации, которую пока плохо понимают.
+
+  expert_history:
+    display_name: "Виктор"
+    role: guest
+    topics: [history_society, regulation]
+    gender: male
+    age: 60
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_history_ref.wav
+    voice_description: >
+      Мужчина около шестидесяти лет. Глубокий зрелый голос, немного суховатый тембр,
+      размеренная речь и чёткие паузы. Подача спокойная и авторитетная.
+    reference_text: >
+      Мы часто считаем современные конфликты совершенно новыми, хотя их логика становится
+      понятнее, если посмотреть на похожие процессы в прошлом.
+
+  expert_ecology:
+    display_name: "Ольга"
+    role: guest
+    topics: [smart_agriculture, sustainability]
+    gender: female
+    age: 28
+    default_language: Russian
+    voice_ref: qwen3-tts-vd/data/voice_refs/expert_ecology_ref.wav
+    voice_description: >
+      Женщина около двадцати восьми лет. Светлый энергичный голос, уверенная подача,
+      темп немного выше среднего. Говорит о практических решениях без драматизации.
+    reference_text: >
+      Устойчивость начинается не с идеальных решений, а с понятных действий,
+      которые можно повторять каждый день и масштабировать.

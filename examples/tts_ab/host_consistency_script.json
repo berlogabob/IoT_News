@@ -1,0 +1,44 @@
+{
+  "episode_id": "host-consistency-smoke",
+  "language": "ru",
+  "title": "Host consistency smoke",
+  "hosts": ["host_maksim", "host_anna"],
+  "guest": "expert_ai",
+  "segments": [
+    {
+      "segment_id": "smoke",
+      "title": "Voice consistency",
+      "lines": [
+        {
+          "line_id": "line_001",
+          "speaker": "host_maksim",
+          "text": "Максим говорит первую фразу. Проверьте, что тембр звучит как один и тот же ведущий.",
+          "pause_after_ms": 300,
+          "source_ids": []
+        },
+        {
+          "line_id": "line_002",
+          "speaker": "host_anna",
+          "text": "Анна говорит первую фразу. Здесь важна стабильность женского голоса между репликами.",
+          "pause_after_ms": 300,
+          "source_ids": []
+        },
+        {
+          "line_id": "line_003",
+          "speaker": "host_maksim",
+          "text": "Максим говорит вторую фразу другим текстом, но голос должен остаться тем же.",
+          "pause_after_ms": 300,
+          "source_ids": []
+        },
+        {
+          "line_id": "line_004",
+          "speaker": "host_anna",
+          "text": "Анна говорит вторую фразу другим текстом, но голос тоже должен остаться тем же.",
+          "pause_after_ms": 0,
+          "source_ids": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}
