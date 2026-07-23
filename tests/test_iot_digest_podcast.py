@@ -29,6 +29,17 @@ class IotDigestControllerTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             CONTROLLER.selected_stages("merge", "collect")
 
+    def test_verify_stage_between_tts_and_merge(self):
+        self.assertEqual(
+            CONTROLLER.selected_stages("tts", "merge"),
+            ("tts", "verify", "merge"),
+        )
+        paths = CONTROLLER.paths(Path("data/runs/2026-06-22/v1_qwen"))
+        self.assertEqual(
+            CONTROLLER.stage_outputs("verify", paths),
+            [paths["verify_report"]],
+        )
+
     def test_paths_are_versioned_under_run_dir(self):
         paths = CONTROLLER.paths(Path("data/runs/2026-06-22/v1_qwen"))
         self.assertEqual(
@@ -36,7 +47,11 @@ class IotDigestControllerTests(unittest.TestCase):
             Path("data/runs/2026-06-22/v1_qwen/editorial/episode_script.json"),
         )
         self.assertEqual(
-            paths["episode"], Path("data/runs/2026-06-22/v1_qwen/audio/episode.mp3")
+            paths["episode"],
+            Path("data/runs/2026-06-22/v1_qwen/audio/IoT Daily Digest, 2026-06-22, Episode 20260622.mp3"),
+        )
+        self.assertEqual(
+            paths["legacy_episode"], Path("data/runs/2026-06-22/v1_qwen/audio/episode.mp3")
         )
 
     def test_date_parser_accepts_iso_date(self):

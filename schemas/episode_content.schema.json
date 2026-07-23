@@ -105,6 +105,7 @@
         "previous_episode_ids": {"type": "array", "items": {"type": "string"}},
         "short_summary": {"type": "string"},
         "cleaned_text": {"type": "string", "minLength": 1},
+        "source_summary": {"type": "string"},
         "tts_text": {"type": "string", "minLength": 1},
         "image_candidates": {"type": "array", "items": {"type": "string"}}
       }

@@ -15,7 +15,15 @@ import yaml
 
 
 ROOT = Path(__file__).resolve().parent.parent
-STAGES = ("collect", "report", "script", "tts", "merge", "review")
+STAGES = ("collect", "report", "script", "tts", "verify", "merge", "archive", "review")
+
+
+def episode_number(covered: str) -> str:
+    return covered.replace("-", "")
+
+
+def episode_filename(covered: str) -> str:
+    return f"IoT Daily Digest, {covered}, Episode {episode_number(covered)}.mp3"
 
 
 def covered_date(value: str) -> str:
@@ -39,6 +47,7 @@ def selected_stages(start: str, end: str) -> tuple[str, ...]:
 
 
 def paths(run_dir: Path) -> dict[str, Path]:
+    covered = run_dir.parent.name
     return {
         "raw": run_dir / "research" / "raw.json",
         "ranked": run_dir / "research" / "ranked_news.json",
@@ -47,7 +56,10 @@ def paths(run_dir: Path) -> dict[str, Path]:
         "script": run_dir / "editorial" / "episode_script.json",
         "validation": run_dir / "editorial" / "validation_report.json",
         "speech": run_dir / "audio" / "speech",
-        "episode": run_dir / "audio" / "episode.mp3",
+        "verify_report": run_dir / "audio" / "verify_report.json",
+        "episode": run_dir / "audio" / episode_filename(covered),
+        "legacy_episode": run_dir / "audio" / "episode.mp3",
+        "archive": run_dir / "archive",
         "review": run_dir / "review",
     }
 
@@ -67,8 +79,16 @@ def stage_outputs(stage: str, files: dict[str, Path]) -> list[Path]:
             if validation.get("publishable") is False:
                 return [files["content"], files["validation"]]
         return [files["content"], files["script"], files["validation"]]
+    if stage == "verify":
+        return [files["verify_report"]]
     if stage == "merge":
         return [files["episode"]]
+    if stage == "archive":
+        return [
+            files["archive"] / "episode_annotation.json",
+            files["archive"] / "podcast_description.html",
+            files["archive"] / "cover.svg",
+        ]
     if stage == "review":
         return [
             files["review"] / "audio_qc.json",
@@ -145,12 +165,13 @@ def main() -> int:
     parser.add_argument("--date", default="yesterday", type=covered_date)
     parser.add_argument("--version", default="v1_qwen")
     parser.add_argument("--from", dest="start", choices=STAGES, default="collect")
-    parser.add_argument("--to", dest="end", choices=STAGES, default="merge")
+    parser.add_argument("--to", dest="end", choices=STAGES, default="archive")
     parser.add_argument("--backend", choices=("qwen", "qwen_clone"), default="qwen")
     parser.add_argument("--approve-tts", action="store_true")
     parser.add_argument("--offline-script", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--whisper-model", default="turbo")
+    parser.add_argument("--skip-verify", action="store_true")
     parser.add_argument("--skip-audio-review-stt", action="store_true")
     args = parser.parse_args()
 
@@ -247,15 +268,51 @@ def main() -> int:
                             args.backend,
                         ]
                     )
+                elif stage == "verify":
+                    cmd = [
+                        py,
+                        "scripts/verify_segments.py",
+                        "--run-dir",
+                        str(run_dir),
+                        "--tts-python",
+                        tts_python,
+                        "--whisper-model",
+                        args.whisper_model,
+                        "--backend",
+                        args.backend,
+                    ]
+                    if args.skip_verify:
+                        cmd.append("--skip-verify")
+                    run(cmd)
                 elif stage == "merge":
+                    merge_cmd = [
+                        py,
+                        "scripts/merge_podcast_audio.py",
+                        "--input",
+                        str(files["speech"]),
+                        "--output",
+                        str(files["episode"]),
+                    ]
+                    mix = yaml.safe_load(
+                        (ROOT / "config" / "pipeline.yaml").read_text()
+                    ).get("mix", {}) or {}
+                    if mix.get("music"):
+                        merge_cmd += ["--music", str(mix["music"])]
+                        merge_cmd += ["--music-db", str(mix.get("music_db", -20))]
+                        merge_cmd += ["--fade", str(mix.get("fade_sec", 2))]
+                        if mix.get("duck", True):
+                            merge_cmd.append("--duck")
+                    run(merge_cmd)
+                    if files["legacy_episode"].exists() or files["legacy_episode"].is_symlink():
+                        files["legacy_episode"].unlink()
+                    files["legacy_episode"].symlink_to(files["episode"].name)
+                elif stage == "archive":
                     run(
                         [
                             py,
-                            "scripts/merge_podcast_audio.py",
-                            "--input",
-                            str(files["speech"]),
-                            "--output",
-                            str(files["episode"]),
+                            "scripts/archive_episode.py",
+                            "--run-dir",
+                            str(run_dir),
                         ]
                     )
                 elif stage == "review":

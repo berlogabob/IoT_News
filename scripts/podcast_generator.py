@@ -186,6 +186,18 @@ def require_canonical_approval(script_path: Path, report_path: Path | None) -> N
         )
 
 
+def parse_only(value: str | None) -> set[int] | None:
+    if not value:
+        return None
+    try:
+        indices = {int(part) for part in value.split(",") if part.strip()}
+    except ValueError as exc:
+        raise ValueError(f"--only must be a comma list of integers: {value}") from exc
+    if not indices:
+        raise ValueError("--only is empty")
+    return indices
+
+
 def output_complete(path: Path) -> bool:
     # ponytail: size check catches interrupted writes; add ffprobe only if non-empty corrupt files appear.
     return path.exists() and path.stat().st_size > 0
@@ -238,6 +250,7 @@ def synthesize_qwen(
     device: str,
     dtype_name: str,
     generate_kwargs: dict | None = None,
+    only: set[int] | None = None,
 ) -> list[dict]:
     try:
         import soundfile as sf
@@ -262,7 +275,8 @@ def synthesize_qwen(
         if not description:
             raise RuntimeError(f"voice_description is missing for {line['speaker']}")
         output = output_dir / f"{index:03d}_{line['speaker']}.wav"
-        if output_complete(output) and not overwrite:
+        regen = overwrite or (only is not None and index in only)
+        if output_complete(output) and not regen:
             status = "skipped"
         else:
             print(f"generate {output.name}: {line['text'][:80]}")
@@ -297,6 +311,7 @@ def synthesize_qwen_clone(
     dtype_name: str,
     x_vector_only: bool,
     generate_kwargs: dict | None = None,
+    only: set[int] | None = None,
 ) -> list[dict]:
     refs = {
         speaker: voice_ref(characters[speaker])
@@ -326,7 +341,8 @@ def synthesize_qwen_clone(
         ref_text = " ".join(str(character.get("reference_text", "")).split())
         if not ref_text and not x_vector_only:
             raise RuntimeError(f"reference_text is missing for {line['speaker']}")
-        if output_complete(output) and not overwrite:
+        regen = overwrite or (only is not None and index in only)
+        if output_complete(output) and not regen:
             status = "skipped"
         else:
             print(f"clone {output.name}: {line['text'][:80]}")
@@ -388,6 +404,10 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--speaker", help="Default speaker for a JSON list of strings.")
     parser.add_argument("--limit", type=int, help="Generate only the first N lines.")
     parser.add_argument(
+        "--only",
+        help="Regenerate only these segment indices, e.g. '7,12' (implies overwrite for them).",
+    )
+    parser.add_argument(
         "--overwrite", action="store_true", help="Regenerate existing segments."
     )
     parser.add_argument(
@@ -412,6 +432,7 @@ def main() -> int:
             raise ValueError(f"unsupported TTS backend: {backend}")
         if args.limit is not None and args.limit < 1:
             raise ValueError("--limit must be at least 1")
+        only = parse_only(args.only)
         aliases = tts.get(
             "speaker_aliases", {"host_a": "host_maksim", "host_b": "host_anna"}
         )
@@ -447,6 +468,7 @@ def main() -> int:
                 args.dtype or tts.get("clone_dtype") or tts.get("dtype", "float16"),
                 bool(tts.get("clone_x_vector_only", False)),
                 generation_kwargs(tts),
+                only,
             )
         else:
             model_id = args.model_id or tts.get("model_id", DEFAULT_QWEN_MODEL)
@@ -459,6 +481,7 @@ def main() -> int:
                 args.device or tts.get("device", "mps"),
                 args.dtype or tts.get("dtype", "float16"),
                 generation_kwargs(tts),
+                only,
             )
 
         manifest = {

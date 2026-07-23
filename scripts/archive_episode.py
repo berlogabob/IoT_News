@@ -80,7 +80,11 @@ def load_archive_data(run_dir: Path) -> dict:
     validation = read_json(run_dir / "editorial" / "validation_report.json")
     manifest = read_json(run_dir / "audio" / "speech" / "audio_manifest.json")
     ranked = read_json(run_dir / "research" / "ranked_news.json")
-    episode = require_file(run_dir / "audio" / "episode.mp3")
+    episode = next(
+        (path for path in sorted((run_dir / "audio").glob("*.mp3")) if path.name != "episode.mp3"),
+        run_dir / "audio" / "episode.mp3",
+    )
+    episode = require_file(episode)
     report = require_file(run_dir / "research" / "report.md")
     if not validation.get("valid") or not validation.get("approved"):
         raise ValueError("episode script is not approved")

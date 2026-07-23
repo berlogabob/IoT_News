@@ -73,7 +73,7 @@ class ScriptBuilderTests(unittest.TestCase):
             for line in segment["lines"]
             if line["source_ids"]
         ]
-        self.assertTrue(lines)
+        self.assertGreaterEqual(len(lines), 10)
         for line in lines:
             self.assertGreaterEqual(
                 SCRIPT_BUILDER.russian_letter_ratio(line["text"]), 0.8

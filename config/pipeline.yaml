@@ -9,7 +9,7 @@ episode:
     ai: expert_ai
     iot: expert_engineering
   article_count: 5
-  max_lines: 16
+  max_lines: 47
   max_chars_per_line: 500
 
 llm:
@@ -23,6 +23,18 @@ llm:
 
 review:
   required_before_tts: true
+
+verify:
+  enabled: true          # per-segment STT check + auto-regenerate before merge
+  min_overlap: 0.6       # word-overlap threshold below which a segment is regenerated
+  max_rounds: 2          # regeneration attempts per failing segment
+  on_fail: warn          # warn | block  (block => stage fails, merge not reached)
+
+mix:
+  music: ""              # path to background music; empty => no music, clean concat
+  music_db: -20
+  duck: true
+  fade_sec: 2
 
 memory:
   enabled: true

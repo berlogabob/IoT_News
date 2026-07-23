@@ -22,3 +22,51 @@ sources:
     limit: 15
     timeout_sec: 30
     enabled: true
+
+  - id: arxiv_cs_ai
+    label: arXiv CS.AI
+    url: https://export.arxiv.org/rss/cs.AI
+    category: research
+    limit: 10
+    timeout_sec: 30
+    enabled: true
+
+  - id: scopus
+    label: Scopus
+    url: http://www.scopus.com
+    category: research_database
+    limit: 0
+    timeout_sec: 30
+    enabled: false
+
+  - id: web_of_science
+    label: Web of Science
+    url: https://www.webofscience.com/
+    category: research_database
+    limit: 0
+    timeout_sec: 30
+    enabled: false
+
+  - id: ei_compendex
+    label: EI Compendex
+    url: http://www.engineeringvillage.com
+    category: research_database
+    limit: 0
+    timeout_sec: 30
+    enabled: false
+
+  - id: ieee_xplore
+    label: IEEE Xplore
+    url: http://ieeexplore.ieee.org
+    category: research_database
+    limit: 0
+    timeout_sec: 30
+    enabled: false
+
+  - id: acm_digital_library
+    label: ACM Digital Library
+    url: https://dl.acm.org/
+    category: research_database
+    limit: 0
+    timeout_sec: 30
+    enabled: false

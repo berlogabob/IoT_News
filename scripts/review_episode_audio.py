@@ -192,7 +192,7 @@ def run_whisper(mp3: Path, review_dir: Path, model: str) -> dict:
             "--output_dir",
             str(review_dir),
             "--output_format",
-            "json",
+            "all",
             "--verbose",
             "False",
         ],
@@ -206,6 +206,9 @@ def run_whisper(mp3: Path, review_dir: Path, model: str) -> dict:
     target = review_dir / "transcript.json"
     if transcript_path != target:
         shutil.copy2(transcript_path, target)
+    srt = review_dir / f"{mp3.stem}.srt"
+    if srt.exists():
+        shutil.copy2(srt, review_dir / "episode.srt")
     return transcript
 
 

@@ -184,6 +184,7 @@ def words(text: str, limit: int) -> str:
 
 
 def content_item(article: dict, memory: dict) -> dict:
+    source_summary = words(article.get("summary", ""), 900)
     cleaned = russian_fallback_line(article)
     previous = memory["previous_episode_ids"]
     tts_text = cleaned
@@ -212,9 +213,17 @@ def content_item(article: dict, memory: dict) -> dict:
         "previous_episode_ids": previous,
         "short_summary": words(cleaned, 200),
         "cleaned_text": cleaned,
+        "source_summary": source_summary,
         "tts_text": tts_text,
         "image_candidates": list(article.get("image_urls", []) or []),
     }
+
+
+def fit_line(text: str, limit: int) -> str:
+    text = " ".join(str(text).split())
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
 
 
 def build_episode_content(
@@ -298,33 +307,50 @@ def deterministic_script(
     articles: list[dict], config: dict, episode_id: str, hosts: list[str], guest: str
 ) -> dict:
     max_lines = int(config.get("episode", {}).get("max_lines", 16))
-    selected = articles[: max(1, max_lines - 2)]
+    max_chars = int(config.get("episode", {}).get("max_chars_per_line", 500))
+    selected = articles[: int(config.get("episode", {}).get("article_count", 5))]
     speakers = [hosts[0], hosts[1], guest]
     lines = [
         {
             "line_id": "line_001",
             "speaker": hosts[0],
-            "text": "Здравствуйте. Это краткий выпуск новостей интернета вещей и искусственного интеллекта.",
+            "text": "Здравствуйте. Это подробный выпуск новостей интернета вещей и искусственного интеллекта: спокойно разбираем, что произошло, почему это важно и где заканчивается маркетинг.",
             "pause_after_ms": 300,
             "source_ids": [],
         }
     ]
-    for index, article in enumerate(selected, 2):
+    per_article = max(1, (max_lines - 2) // max(1, len(selected)))
+    templates = [
+        "Первая деталь: {base} Здесь важно не название продукта само по себе, а то, какую рабочую привычку оно меняет для команд, разработчиков и пользователей.",
+        "Контекст для слушателя: эта новость показывает, что рынок двигается от отдельных демонстраций к прикладным сценариям, где ценятся скорость внедрения, стоимость владения, контроль над данными и понятная ответственность.",
+        "Практический вывод: если смотреть на это как на рабочий инструмент, главный вопрос не в громком анонсе, а в том, насколько стабильно решение выдержит реальную нагрузку, интеграции, безопасность и поддержку.",
+        "Риск тоже понятен: вокруг таких запусков легко перепутать маркетинговый эффект с продуктовой зрелостью. Поэтому полезно проверять, кто платит, кто внедряет и какая часть процесса действительно автоматизируется.",
+        "Ещё один слой — влияние на инфраструктуру. Когда такие инструменты становятся массовыми, меняются требования к облакам, устройствам, каналам связи, журналированию действий и к тому, как команды объясняют решения внутри компании.",
+        "Для пользователя это выглядит проще, чем есть на самом деле: нажал кнопку, получил результат. Но под капотом остаются данные, права доступа, качество исходной информации, стоимость ошибок и необходимость понятного отката.",
+        "Поэтому я бы смотрел на метрики после запуска: сколько ручных шагов исчезло, насколько быстрее стала работа, не выросли ли риски безопасности и есть ли понятный экономический эффект, а не только красивая демонстрация.",
+        "Если связать это с предыдущими новостями, виден общий сдвиг: инструменты всё чаще берут на себя не одну узкую операцию, а целый кусок рабочего процесса. Это удобно, но требует дисциплины в проверке результатов.",
+        "Для рынка это означает ещё один шаг к нормализации искусственного интеллекта и интернета вещей как обычной инфраструктуры, а не отдельной экспериментальной витрины для презентаций.",
+    ]
+    line_no = 2
+    for article in selected:
         text = article.get("tts_text") or russian_fallback_line(article)
-        lines.append(
-            {
-                "line_id": f"line_{index:03d}",
-                "speaker": speakers[(index - 2) % len(speakers)],
-                "text": text[:500],
-                "pause_after_ms": 250,
-                "source_ids": [article.get("article_id") or article["source_id"]],
-            }
-        )
+        source_id = article.get("article_id") or article["source_id"]
+        for template in templates[:per_article]:
+            lines.append(
+                {
+                    "line_id": f"line_{line_no:03d}",
+                    "speaker": speakers[(line_no - 2) % len(speakers)],
+                    "text": fit_line(template.format(base=text), max_chars),
+                    "pause_after_ms": 250,
+                    "source_ids": [source_id],
+                }
+            )
+            line_no += 1
     lines.append(
         {
-            "line_id": f"line_{len(lines) + 1:03d}",
+            "line_id": f"line_{line_no:03d}",
             "speaker": hosts[1],
-            "text": "На этом всё. Ссылки на источники сохранены в материалах выпуска.",
+            "text": "На этом всё. Ссылки на источники, описание выпуска и материалы сохранены рядом с аудио. Спасибо, что слушаете IoT и AI дайджест.",
             "pause_after_ms": 0,
             "source_ids": [],
         }
@@ -392,7 +418,7 @@ def llm_script(
         {
             "source_id": article.get("article_id") or article["source_id"],
             "title": article["title"],
-            "summary": (article.get("cleaned_text") or article.get("summary", ""))[:1200],
+            "summary": (article.get("source_summary") or article.get("cleaned_text") or article.get("summary", ""))[:1200],
             "url": article.get("link") or article.get("url"),
             "category": article["category"],
         }
@@ -421,7 +447,7 @@ def llm_script(
                     "Rewrite the supplied podcast lines as natural Russian dialogue. Preserve every "
                     "line_id, speaker, factual meaning, and source assignment. Return only JSON with "
                     'this shape: {"title": "...", "lines": [{"line_id": "...", '
-                    '"text": "..."}]}. Do not return the full episode schema.'
+                    '"text": "..."}]}. Do not return the full episode schema. Target a 15-20 minute episode.'
                 ),
             },
             {

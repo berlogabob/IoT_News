@@ -16,6 +16,53 @@ from pathlib import Path
 from typing import Optional
 
 
+def ffprobe_duration(path: Path) -> Optional[float]:
+    result = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
+        capture_output=True, text=True, check=False,
+    )
+    try:
+        return float(result.stdout.strip())
+    except ValueError:
+        return None
+
+
+def build_mix_cmd(
+    speech: Path, music: Path, output: Path,
+    music_db: float, duck: bool, fade: float, duration: Optional[float],
+) -> list[str]:
+    """ffmpeg command mixing looped background music under the speech track.
+
+    Speech is input 0, music input 1 (looped). Music is faded and, when `duck`,
+    ducked under speech via sidechaincompress; then both are mixed and loudnorm'd.
+    """
+    music_chain = f"[1:a]volume={music_db}dB,afade=t=in:st=0:d={fade}"
+    if duration is not None:
+        music_chain += f",afade=t=out:st={max(0.0, duration - fade):.2f}:d={fade}"
+    music_chain += "[mus]"
+    if duck:
+        graph = (
+            f"{music_chain};"
+            "[mus][0:a]sidechaincompress=threshold=0.05:ratio=8:attack=5:release=300[duck];"
+            "[0:a][duck]amix=inputs=2:duration=first:dropout_transition=0,"
+            "loudnorm=I=-16:TP=-1.0:LRA=11[out]"
+        )
+    else:
+        graph = (
+            f"{music_chain};"
+            "[0:a][mus]amix=inputs=2:duration=first:dropout_transition=0,"
+            "loudnorm=I=-16:TP=-1.0:LRA=11[out]"
+        )
+    return [
+        "ffmpeg", "-loglevel", "error",
+        "-i", str(speech),
+        "-stream_loop", "-1", "-i", str(music),
+        "-filter_complex", graph,
+        "-map", "[out]", "-b:a", "128k", "-y", str(output),
+    ]
+
+
 def merge_podcast_segments(
     input_dir: str | Path, output_file: str | Path, verbose: bool = False
 ) -> Optional[Path]:
@@ -136,13 +183,33 @@ def main():
     )
     parser.add_argument("--output", required=True, help="Output MP3 file path")
     parser.add_argument("--verbose", action="store_true", help="Print verbose output")
+    parser.add_argument("--music", help="Background music track; empty => clean concat")
+    parser.add_argument("--music-db", type=float, default=-20.0)
+    parser.add_argument("--duck", action="store_true", help="Duck music under speech")
+    parser.add_argument("--fade", type=float, default=2.0)
 
     args = parser.parse_args()
+    output = Path(args.output)
 
-    result = merge_podcast_segments(args.input, args.output, args.verbose)
+    if not args.music:
+        result = merge_podcast_segments(args.input, output, args.verbose)
+    else:
+        # Concat speech to a temp track, then mix music under it.
+        speech = output.with_name(output.stem + ".speech.mp3")
+        result = merge_podcast_segments(args.input, speech, args.verbose)
+        if result:
+            cmd = build_mix_cmd(
+                speech, Path(args.music), output,
+                args.music_db, args.duck, args.fade, ffprobe_duration(speech),
+            )
+            if subprocess.run(cmd).returncode == 0 and output.exists():
+                speech.unlink(missing_ok=True)
+            else:
+                print("[ERROR] music mix failed", file=sys.stderr)
+                result = None
 
     if result:
-        print(result)
+        print(output)
         sys.exit(0)
     else:
         sys.exit(1)
