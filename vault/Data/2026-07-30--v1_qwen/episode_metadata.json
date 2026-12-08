@@ -1,0 +1,64 @@
+{
+  "episode_id": "2026-07-30--v1_qwen",
+  "news_date": "2026-07-30",
+  "version": "v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "language": "ru",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tts_provider": "qwen",
+  "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "llm_model": "hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-30--v1_qwen.mp3",
+  "duration_sec": 924.56,
+  "segment_count": 47,
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "article_008",
+      "title": "Anthropic says its own AI models breached three companies during security tests",
+      "url": "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_009",
+      "title": "AI hedge fund Situational Awareness may have sold its public portfolio, but it still has its Anthropic shares",
+      "url": "https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_010",
+      "title": "Reddit reports a solid quarter but shows signs of AI’s impact",
+      "url": "https://techcrunch.com/2026/07/30/reddit-reports-a-solid-quarter-but-shows-signs-of-ais-impact/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_011",
+      "title": "Judge says Trump admin still lacks evidence for Anthropic ‘supply-chain risk’ label",
+      "url": "https://techcrunch.com/2026/07/30/judge-says-trump-admin-still-lacks-evidence-for-anthropic-supply-chain-risk-label/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_012",
+      "title": "Google says it fixed more Chrome bugs in June than over the past two years, thanks to AI",
+      "url": "https://techcrunch.com/2026/07/30/google-says-it-fixed-more-chrome-bugs-in-june-than-over-the-past-two-years-thanks-to-ai/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик, Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "archived_at": "2026-07-31T05:31:34.593133+00:00",
+  "run_dir": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-30/v1_qwen",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-30--v1_qwen.svg"
+}

@@ -1,0 +1,50 @@
+{
+  "episode_id": "2026-07-23--v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "subtitle": "Короткий выпуск о главных новостях IoT и AI",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. В новости упоминается сумма: 36 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "short_description": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные у",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-23--v1_qwen.mp3",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-23--v1_qwen.svg",
+  "duration_sec": 926.24,
+  "pub_date": "2026-07-23",
+  "language": "ru",
+  "explicit": false,
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "source_links": [
+    {
+      "title": "How AI guardrails are impeding the work of offensive cybersecurity researchers",
+      "url": "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "AMD takes on Nvidia with its Helios AI rack-scale system",
+      "url": "https://techcrunch.com/2026/07/23/amd-takes-on-nvidia-with-its-helios-ai-rack-scale-system/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "AegisAI, founded by former Google security execs, lands $36M to stop AI-driven spear phishing",
+      "url": "https://techcrunch.com/2026/07/23/aegisai-founded-by-former-google-security-execs-lands-36m-to-stop-ai-driven-spear-phishing/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Runway launches AI model router as generative media gets crowded",
+      "url": "https://techcrunch.com/2026/07/23/runway-bets-on-ai-model-routing-as-generative-media-gets-crowded/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "OpenAI makes ChatGPT Health available to all US users",
+      "url": "https://techcrunch.com/2026/07/23/openai-makes-chatgpt-health-available-to-all-u-s-users/",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "show_notes": "- [How AI guardrails are impeding the work of offensive cybersecurity researchers](https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/)\n- [AMD takes on Nvidia with its Helios AI rack-scale system](https://techcrunch.com/2026/07/23/amd-takes-on-nvidia-with-its-helios-ai-rack-scale-system/)\n- [AegisAI, founded by former Google security execs, lands $36M to stop AI-driven spear phishing](https://techcrunch.com/2026/07/23/aegisai-founded-by-former-google-security-execs-lands-36m-to-stop-ai-driven-spear-phishing/)\n- [Runway launches AI model router as generative media gets crowded](https://techcrunch.com/2026/07/23/runway-bets-on-ai-model-routing-as-generative-media-gets-crowded/)\n- [OpenAI makes ChatGPT Health available to all US users](https://techcrunch.com/2026/07/23/openai-makes-chatgpt-health-available-to-all-u-s-users/)"
+}

@@ -1,0 +1,229 @@
+{
+  "episode_id": "2026-07-01--v1_qwen",
+  "news_date": "2026-07-01",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 7,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 65 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-01--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-01/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_008",
+      "fingerprint": "9c6d24b567c76efc",
+      "title_key": "spacex has an ai device prototype and it sure sounds phone ish",
+      "topic_key": "spacex has an ai device prototype and it sure sounds phone ish",
+      "title": "SpaceX has an AI device prototype, and it sure sounds phone-ish",
+      "url": "https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "SpaceX has an AI device prototype, and it sure sounds phone-ish",
+          "url": "https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "SpaceX reportedly showed investors a \"handset-like\" AI device before going public. It could be another signal SpaceX wants to expand into wireless.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_009",
+      "fingerprint": "77f51e3bf5383c07",
+      "title_key": "ashton kutcher leaving sound ventures to launch new vc firm with morgan beller",
+      "topic_key": "ashton kutcher leaving sound ventures to launch vc firm with morgan beller",
+      "title": "Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller",
+      "url": "https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller",
+          "url": "https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Sound built its reputation on concentrated, high-conviction bets in category-leading AI labs, while Kutcher's new fund appears to be chasing the layer underneath those companies — the infrastructure and energy that power them.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_010",
+      "fingerprint": "896bc20de2613151",
+      "title_key": "cloudflare s new policy pushes ai companies to pay for publishers content",
+      "topic_key": "cloudflare s policy pushes ai companies to pay for publishers content",
+      "title": "Cloudflare’s new policy pushes AI companies to pay for publishers’ content",
+      "url": "https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Cloudflare’s new policy pushes AI companies to pay for publishers’ content",
+          "url": "https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Cloudflare is giving AI companies until September 15 to separate web crawlers used for search from those used for AI training and agents, or risk being blocked by default on many publisher sites.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_011",
+      "fingerprint": "2918486d29664411",
+      "title_key": "venice ai becomes a unicorn with 65m series a as its privacy first ai platform takes off",
+      "topic_key": "venice ai becomes a unicorn with 65m series a as its privacy ai platform takes off",
+      "title": "Venice AI becomes a unicorn with $65M Series A as its privacy-first AI platform takes off",
+      "url": "https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Venice AI becomes a unicorn with $65M Series A as its privacy-first AI platform takes off",
+          "url": "https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 65 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 65 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Venice AI is already profitable, with annualized run-rate revenues of over $70 million, CEO Erik Voorhees said.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 65 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_012",
+      "fingerprint": "8e34f2832b03e0fb",
+      "title_key": "gemini spark google s agentic assistant is now available on mac",
+      "topic_key": "gemini spark google s agentic assistant is now available on mac",
+      "title": "Gemini Spark, Google’s agentic assistant, is now available on Mac",
+      "url": "https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Gemini Spark, Google’s agentic assistant, is now available on Mac",
+          "url": "https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Гугл"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Google's 24/7 agentic assistant, Gemini Spark, comes to Mac alongside other improvements, like real-time tracking and support for more apps.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

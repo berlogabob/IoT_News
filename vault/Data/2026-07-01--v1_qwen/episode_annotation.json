@@ -1,0 +1,50 @@
+{
+  "episode_id": "2026-07-01--v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "subtitle": "Короткий выпуск о главных новостях IoT и AI",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 65 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "short_description": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть ",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-01--v1_qwen.mp3",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-01--v1_qwen.svg",
+  "duration_sec": 931.04,
+  "pub_date": "2026-07-01",
+  "language": "ru",
+  "explicit": false,
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "source_links": [
+    {
+      "title": "SpaceX has an AI device prototype, and it sure sounds phone-ish",
+      "url": "https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller",
+      "url": "https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Cloudflare’s new policy pushes AI companies to pay for publishers’ content",
+      "url": "https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Venice AI becomes a unicorn with $65M Series A as its privacy-first AI platform takes off",
+      "url": "https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Gemini Spark, Google’s agentic assistant, is now available on Mac",
+      "url": "https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "show_notes": "- [SpaceX has an AI device prototype, and it sure sounds phone-ish](https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/)\n- [Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/)\n- [Cloudflare’s new policy pushes AI companies to pay for publishers’ content](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/)\n- [Venice AI becomes a unicorn with $65M Series A as its privacy-first AI platform takes off](https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/)\n- [Gemini Spark, Google’s agentic assistant, is now available on Mac](https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/)"
+}

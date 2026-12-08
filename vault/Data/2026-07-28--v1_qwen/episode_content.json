@@ -1,0 +1,223 @@
+{
+  "episode_id": "2026-07-28--v1_qwen",
+  "news_date": "2026-07-28",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 7,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. В новости упоминается сумма: 200 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 52 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 410 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-28--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-28/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_008",
+      "fingerprint": "50c1f0597bb0b8a5",
+      "title_key": "bot detection startup spur nabs 200m from insight",
+      "topic_key": "bot detection startup spur nabs 200m from insight",
+      "title": "Bot-detection startup Spur nabs $200M from Insight",
+      "url": "https://techcrunch.com/2026/07/28/bot-detection-startup-spur-nabs-200m-from-insight/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Bot-detection startup Spur nabs $200M from Insight",
+          "url": "https://techcrunch.com/2026/07/28/bot-detection-startup-spur-nabs-200m-from-insight/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. В новости упоминается сумма: 200 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. В новости упоминается сумма: 200 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Spur Intelligence has raised a $200 million round from Insight Partners for its tech that can identify legit human traffic from bots.",
+      "tts_text": "Новость из сферы искусственного интеллекта. В новости упоминается сумма: 200 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_009",
+      "fingerprint": "7edc25ec587985d3",
+      "title_key": "mcp startup runlayer accuses rippling of stealing its product idea",
+      "topic_key": "mcp startup runlayer accuses rippling of stealing its product idea",
+      "title": "MCP startup Runlayer accuses Rippling of stealing its product idea",
+      "url": "https://techcrunch.com/2026/07/28/mcp-startup-runlayer-accuses-rippling-of-stealing-its-product-idea/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "MCP startup Runlayer accuses Rippling of stealing its product idea",
+          "url": "https://techcrunch.com/2026/07/28/mcp-startup-runlayer-accuses-rippling-of-stealing-its-product-idea/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Runlayer is suing Rippling after Rippling evaluated the startup's MCP gateway product and then opted to build one itself.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_010",
+      "fingerprint": "133363b7076f3be8",
+      "title_key": "data centers may face temporary power cuts to prevent blackouts on largest us grid",
+      "topic_key": "data centers may face temporary power cuts to prevent blackouts on largest us grid",
+      "title": "Data centers may face temporary power cuts to prevent blackouts on largest US grid",
+      "url": "https://techcrunch.com/2026/07/28/data-centers-may-face-temporary-power-cuts-to-prevent-blackouts-on-largest-us-grid/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Data centers may face temporary power cuts to prevent blackouts on largest US grid",
+          "url": "https://techcrunch.com/2026/07/28/data-centers-may-face-temporary-power-cuts-to-prevent-blackouts-on-largest-us-grid/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "The decision arrives as the breakneck pace of data center construction has grid operators scrambling to generate power.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_011",
+      "fingerprint": "c4117fb1cbb45726",
+      "title_key": "fish audio raises 52m seed to build ai voice models for creators and enterprises",
+      "topic_key": "fish audio 52m seed to build ai voice models for creators and enterprises",
+      "title": "Fish Audio raises $52M seed to build AI voice models for creators and enterprises",
+      "url": "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Fish Audio raises $52M seed to build AI voice models for creators and enterprises",
+          "url": "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 52 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 52 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Since launching last year, the startup today has more than 8 million people using the open source or hosted version of its models, and now generates annual recurring revenue of $21 million.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 52 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_012",
+      "fingerprint": "076b5a9a213c93e6",
+      "title_key": "recursive superintelligence signs 410m compute deal with amazon",
+      "topic_key": "recursive superintelligence signs 410m compute deal with amazon",
+      "title": "Recursive Superintelligence signs $410M compute deal with Amazon",
+      "url": "https://techcrunch.com/2026/07/28/recursive-superintelligence-signs-400-compute-deal-with-amazon/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Recursive Superintelligence signs $410M compute deal with Amazon",
+          "url": "https://techcrunch.com/2026/07/28/recursive-superintelligence-signs-400-compute-deal-with-amazon/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 410 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 410 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Recursive’s emphasis on self-improving AI systems means much of the budget that would traditionally go toward headcount and operations is put straight into compute, as the company seeks to automate its own product development process.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 410 миллионов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

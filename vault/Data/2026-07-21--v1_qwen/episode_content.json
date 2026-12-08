@@ -1,0 +1,230 @@
+{
+  "episode_id": "2026-07-21--v1_qwen",
+  "news_date": "2026-07-21",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 7,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "The AI compute gap: Enterprises are buying infrastructure faster than they can measure what it costs",
+      "previous_episode_ids": [
+        "2026-07-17--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "The agent security gap: 54% of enterprises have already had an AI agent incident, and most still let agents share credentials",
+      "previous_episode_ids": [
+        "2026-07-17--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "The AI context gap: Enterprise AI organizations have a trust problem, not a retrieval problem — and most are still building the fix",
+      "previous_episode_ids": [
+        "2026-07-17--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "The agent evaluation gap: Enterprise AI organizations have a reality-alignment problem, not a coverage problem — and most are shipping to production anyway",
+      "previous_episode_ids": [
+        "2026-07-17--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Agentic orchestration: Enterprise AI organizations have a deployment problem, not a platform problem — and most are calling chatbots agents",
+      "previous_episode_ids": [
+        "2026-07-17--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-21--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-21/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_008",
+      "fingerprint": "7d968fc2635a3524",
+      "title_key": "meta is testing an ai bedtime story app for people with no imagination",
+      "topic_key": "meta is testing an ai bedtime story app for people with no imagination",
+      "title": "Meta is testing an AI bedtime story app for people with no imagination",
+      "url": "https://techcrunch.com/2026/07/21/meta-is-testing-an-ai-bedtime-story-app-for-people-with-no-imagination/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Meta is testing an AI bedtime story app for people with no imagination",
+          "url": "https://techcrunch.com/2026/07/21/meta-is-testing-an-ai-bedtime-story-app-for-people-with-no-imagination/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "At last, a tech company has found a way to outsource humanity's oldest pastime: using our imaginations.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_009",
+      "fingerprint": "3fdc40a5e56bd575",
+      "title_key": "openai says hugging face was breached by its pre release models",
+      "topic_key": "openai says hugging face was breached by its pre release models",
+      "title": "OpenAI says Hugging Face was breached by its pre-release models",
+      "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "OpenAI says Hugging Face was breached by its pre-release models",
+          "url": "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Опен-Эй-Ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "OpenAI has come forward to claim responsibility for the Hugging Face breach, saying it was the result of internal testing gone awry.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_010",
+      "fingerprint": "af59977501275694",
+      "title_key": "jack dorsey is taking on slack with buzz a group chat platform for teams and their ai agents",
+      "topic_key": "jack dorsey is taking on slack with buzz a group chat platform for teams and their ai agents",
+      "title": "Jack Dorsey is taking on Slack with Buzz, a group chat platform for teams and their AI agents",
+      "url": "https://techcrunch.com/2026/07/21/jack-dorsey-is-taking-on-slack-with-buzz-a-group-chat-platform-for-teams-and-their-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Jack Dorsey is taking on Slack with Buzz, a group chat platform for teams and their AI agents",
+          "url": "https://techcrunch.com/2026/07/21/jack-dorsey-is-taking-on-slack-with-buzz-a-group-chat-platform-for-teams-and-their-ai-agents/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Buzz is a group chat platform for the workplace that puts humans and their AI agents in the same conversation.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_011",
+      "fingerprint": "3dd9888813d83985",
+      "title_key": "ai and the rise of the universal entertainment app",
+      "topic_key": "ai and the rise of the universal entertainment app",
+      "title": "AI and the rise of the universal entertainment app",
+      "url": "https://techcrunch.com/2026/07/21/ai-and-the-rise-of-the-universal-entertainment-app/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "AI and the rise of the universal entertainment app",
+          "url": "https://techcrunch.com/2026/07/21/ai-and-the-rise-of-the-universal-entertainment-app/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Over the past decade, streaming platforms competed by dominating individual formats like music, video, podcasts, or audiobooks. Now, as AI makes it easier to create, organize, and recommend content, those distinctions are fading, pushing companies like Spotify, Netflix, YouTube, and TikTok to become all-purpose entertainment destinations instead.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_012",
+      "fingerprint": "01119b73028b4558",
+      "title_key": "google releases three new gemini models but no 3 5 pro",
+      "topic_key": "google releases three gemini models but no pro",
+      "title": "Google releases three new Gemini models — but no 3.5 Pro",
+      "url": "https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Google releases three new Gemini models — but no 3.5 Pro",
+          "url": "https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Гугл",
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Google released Gemini 3.6 Flash, 3.5 Flash-Lite, and Flash Cyber, but the continued absence of Gemini 3.5 Pro raises fresh questions about its AI strategy.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "episode_id": "2026-06-30--v1_qwen",
+  "news_date": "2026-06-30",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 10,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_008",
+      "title": "The ‘Father of the Internet’ is finally retiring",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_010",
+      "title": "Wayve launches $85M employee tender offer at $8.5B valuation",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_011",
+      "title": "The DeepMind trio who built a poker AI are now making money for quant hedge funds",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 5 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик, Клод. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-06-30--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-06-30/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_009",
+      "fingerprint": "8824530ad2d0a4ab",
+      "title_key": "trump drops restrictions on anthropic s mythos and fable models",
+      "topic_key": "trump drops restrictions on anthropic s mythos and fable models",
+      "title": "Trump drops restrictions on Anthropic’s Mythos and Fable models",
+      "url": "https://techcrunch.com/2026/06/30/trump-drops-restrictions-on-anthropics-mythos-and-fable-models/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Trump drops restrictions on Anthropic’s Mythos and Fable models",
+          "url": "https://techcrunch.com/2026/06/30/trump-drops-restrictions-on-anthropics-mythos-and-fable-models/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Антропик",
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "The Trump administration's erratic approach to AI policymaking has left companies across the industry with little clarity about what will govern future model releases.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_012",
+      "fingerprint": "374fd69c9f68782a",
+      "title_key": "google introduces a faster cheaper image generator with nano banana 2 lite",
+      "topic_key": "google introduces a faster cheaper image generator with nano banana lite",
+      "title": "Google introduces a faster, cheaper image generator with Nano Banana 2 Lite",
+      "url": "https://techcrunch.com/2026/06/30/google-introduces-a-faster-cheaper-image-generator-with-nano-banana-2-lite/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Google introduces a faster, cheaper image generator with Nano Banana 2 Lite",
+          "url": "https://techcrunch.com/2026/06/30/google-introduces-a-faster-cheaper-image-generator-with-nano-banana-2-lite/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Гугл",
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Google is updating its image generator to make it faster and cheaper, making it a more useful tool for creators looking to make AI content.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_013",
+      "fingerprint": "71f78a6f83c77f13",
+      "title_key": "nvidia competitor etched hits 5b valuation 1b in sales for ai chip",
+      "topic_key": "nvidia competitor etched hits 5b valuation 1b in sales for ai chip",
+      "title": "Nvidia competitor Etched hits $5B valuation, $1B in sales for AI chip",
+      "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Nvidia competitor Etched hits $5B valuation, $1B in sales for AI chip",
+          "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 5 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 5 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Nvidia AI chip competitor Etched says it has already booked $1 billion under contract for the inference systems powered by its chip.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 5 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_014",
+      "fingerprint": "ed93069ae7772a44",
+      "title_key": "anthropic launches claude sonnet 5 as a cheaper way to run agents",
+      "topic_key": "anthropic claude sonnet as a cheaper way to run agents",
+      "title": "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+      "url": "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+          "url": "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Антропик",
+        "Клод"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Клод. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Клод. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Anthropic’s Claude Sonnet 5 brings stronger agentic capabilities, lower pricing, and improved safety, positioning the model as a cheaper alternative to Opus, GPT-5.5, and Gemini Pro.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Антропик, Клод. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_015",
+      "fingerprint": "759e2573fbbc9fa5",
+      "title_key": "acti puts ai agents directly into your smartphone keyboard",
+      "topic_key": "acti puts ai agents directly into your smartphone keyboard",
+      "title": "Acti puts AI agents directly into your smartphone keyboard",
+      "url": "https://techcrunch.com/2026/06/30/acti-puts-ai-agents-directly-into-your-smartphone-keyboard/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Acti puts AI agents directly into your smartphone keyboard",
+          "url": "https://techcrunch.com/2026/06/30/acti-puts-ai-agents-directly-into-your-smartphone-keyboard/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Acti is betting the smartphone keyboard is the next home for AI assistants. The startup's new keyboard for iOS and Android works across apps and lets users create custom AI-powered shortcuts using natural language.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

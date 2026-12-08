@@ -1,0 +1,64 @@
+{
+  "episode_id": "2026-07-17--v1_qwen",
+  "news_date": "2026-07-17",
+  "version": "v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "language": "ru",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tts_provider": "qwen",
+  "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "llm_model": "hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-17--v1_qwen.mp3",
+  "duration_sec": 926.72,
+  "segment_count": 47,
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "article_001",
+      "title": "The AI compute gap: Enterprises are buying infrastructure faster than they can measure what it costs",
+      "url": "https://venturebeat.com/ai/the-ai-compute-gap-enterprises-are-buying-infrastructure-faster-than-they-can-measure-what-it-costs",
+      "category": "ai",
+      "source": "VentureBeat AI"
+    },
+    {
+      "source_id": "article_002",
+      "title": "The agent security gap: 54% of enterprises have already had an AI agent incident, and most still let agents share credentials",
+      "url": "https://venturebeat.com/ai/the-agent-security-gap-54-of-enterprises-have-already-had-an-ai-agent-incident-and-most-still-let-agents-share-credentials",
+      "category": "ai",
+      "source": "VentureBeat AI"
+    },
+    {
+      "source_id": "article_003",
+      "title": "The AI context gap: Enterprise AI organizations have a trust problem, not a retrieval problem — and most are still building the fix",
+      "url": "https://venturebeat.com/ai/the-ai-context-gap-enterprise-ai-organizations-have-a-trust-problem-not-a-retrieval-problem-and-most-are-still-building-the-fix",
+      "category": "ai",
+      "source": "VentureBeat AI"
+    },
+    {
+      "source_id": "article_004",
+      "title": "The agent evaluation gap: Enterprise AI organizations have a reality-alignment problem, not a coverage problem — and most are shipping to production anyway",
+      "url": "https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway",
+      "category": "ai",
+      "source": "VentureBeat AI"
+    },
+    {
+      "source_id": "article_005",
+      "title": "Agentic orchestration: Enterprise AI organizations have a deployment problem, not a platform problem — and most are calling chatbots agents",
+      "url": "https://venturebeat.com/ai/agentic-orchestration-enterprise-ai-organizations-have-a-deployment-problem-not-a-platform-problem-and-most-are-calling-chatbots-agents",
+      "category": "ai",
+      "source": "VentureBeat AI"
+    }
+  ],
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик, Клод, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Гугл. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "venturebeat_ai"
+  ],
+  "archived_at": "2026-07-18T05:22:20.933564+00:00",
+  "run_dir": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-17/v1_qwen",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-17--v1_qwen.svg"
+}

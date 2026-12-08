@@ -1,0 +1,234 @@
+{
+  "episode_id": "2026-07-29--v1_qwen",
+  "news_date": "2026-07-29",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 7,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. В новости упоминается сумма: 3.2 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-29--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-29/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_008",
+      "fingerprint": "98d58a46009d50a3",
+      "title_key": "microsoft is openly competing with openai anthropic more than ever",
+      "topic_key": "microsoft is openly competing with openai anthropic more than ever",
+      "title": "Microsoft is openly competing with OpenAI, Anthropic more than ever",
+      "url": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Microsoft is openly competing with OpenAI, Anthropic more than ever",
+          "url": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "Майкрософт",
+        "Антропик",
+        "Опен-Эй-Ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Microsoft pitched its own homegrown AI models, harnesses, and even a Mythos competitor on Wednesday, telling Wall Street it plans for continued growth.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_009",
+      "fingerprint": "2c4524fd57261d20",
+      "title_key": "mark zuckerberg predicts that billions of people will have personal ai agents in five years",
+      "topic_key": "mark zuckerberg predicts that billions of people will have personal ai agents in five",
+      "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
+      "url": "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
+          "url": "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "As Meta pours billions into AI infrastructure and agents, Zuckerberg is working to convince investors that the payoff will be worth the price.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_010",
+      "fingerprint": "aa712ff46b402233",
+      "title_key": "microsoft logs 3 2b from anthropic investment but openai was a mixed bag",
+      "topic_key": "microsoft logs 2b from anthropic investment but openai was a mixed bag",
+      "title": "Microsoft logs $3.2B from Anthropic investment, but OpenAI was a mixed bag",
+      "url": "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Microsoft logs $3.2B from Anthropic investment, but OpenAI was a mixed bag",
+          "url": "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "Майкрософт",
+        "Антропик",
+        "Опен-Эй-Ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. В новости упоминается сумма: 3.2 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. В новости упоминается сумма: 3.2 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "When Microsoft reported killer fourth-quarter earnings for its fiscal 2026 year (which ended June 30), it tucked in an interesting little tidbit about how its investments in the two biggest, and competing, AI labs are doing.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. В новости упоминается сумма: 3.2 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_011",
+      "fingerprint": "fbfcaca9c3f0c93b",
+      "title_key": "zuckerberg says meta s enterprise ai opportunity extends beyond agents",
+      "topic_key": "zuckerberg says meta s enterprise ai opportunity extends beyond agents",
+      "title": "Zuckerberg says Meta’s enterprise AI opportunity extends beyond agents",
+      "url": "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Zuckerberg says Meta’s enterprise AI opportunity extends beyond agents",
+          "url": "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "On the company’s second-quarter earnings call Wednesday, CEO Mark Zuckerberg said Meta sees a “large enterprise opportunity” spanning AI agents, APIs, compute, and internal software.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_012",
+      "fingerprint": "37558a659aede364",
+      "title_key": "discover what s next for ai from the saas reckoning to the agent security gap at techcrunch disrupt 2026",
+      "topic_key": "discover what s next for ai from the saas reckoning to the agent security gap at techcrunch disrupt",
+      "title": "Discover what’s next for AI, from the SaaS reckoning to the agent security gap, at TechCrunch Disrupt 2026",
+      "url": "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Discover what’s next for AI, from the SaaS reckoning to the agent security gap, at TechCrunch Disrupt 2026",
+          "url": "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "techcrunch_ai",
+        "ai"
+      ],
+      "entities": [
+        "Гугл",
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "At TechCrunch Disrupt 2026, the AI Stage is back to dig into the single hottest topic in the community for the past few years, presented by Google for Startups.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

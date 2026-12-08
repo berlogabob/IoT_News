@@ -1,0 +1,52 @@
+{
+  "episode_id": "2026-07-26--v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "subtitle": "Короткий выпуск о главных новостях IoT и AI",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "short_description": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть ",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-26--v1_qwen.mp3",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-26--v1_qwen.svg",
+  "duration_sec": 923.36,
+  "pub_date": "2026-07-26",
+  "language": "ru",
+  "explicit": false,
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tags": [
+    "ai",
+    "iot",
+    "iot_business_news",
+    "techcrunch_ai"
+  ],
+  "source_links": [
+    {
+      "title": "Are brain waves the next unlock for physical AI?",
+      "url": "https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Making sense of the panic over Chinese AI",
+      "url": "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Hugging Face CEO calls for ‘radical transparency’ after ‘unprecedented’ OpenAI hack",
+      "url": "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Connected Vehicle Supply Chains Enter a New Era of Regulatory Risk",
+      "url": "https://iotbusinessnews.com/2026/07/24/connected-vehicle-supply-chains-enter-a-new-era-of-regulatory-risk/",
+      "source": "IoT Business News"
+    },
+    {
+      "title": "How Connected Access Systems Are Reshaping the Future of Commercial Buildings",
+      "url": "https://iotbusinessnews.com/2026/07/23/how-connected-access-systems-are-reshaping-the-future-of-commercial-buildings/",
+      "source": "IoT Business News"
+    }
+  ],
+  "show_notes": "- [Are brain waves the next unlock for physical AI?](https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/)\n- [Making sense of the panic over Chinese AI](https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/)\n- [Hugging Face CEO calls for ‘radical transparency’ after ‘unprecedented’ OpenAI hack](https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/)\n- [Connected Vehicle Supply Chains Enter a New Era of Regulatory Risk](https://iotbusinessnews.com/2026/07/24/connected-vehicle-supply-chains-enter-a-new-era-of-regulatory-risk/)\n- [How Connected Access Systems Are Reshaping the Future of Commercial Buildings](https://iotbusinessnews.com/2026/07/23/how-connected-access-systems-are-reshaping-the-future-of-commercial-buildings/)"
+}

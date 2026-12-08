@@ -1,0 +1,64 @@
+{
+  "episode_id": "2026-07-27--v1_qwen",
+  "news_date": "2026-07-27",
+  "version": "v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "language": "ru",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tts_provider": "qwen",
+  "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "llm_model": "hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-27--v1_qwen.mp3",
+  "duration_sec": 933.84,
+  "segment_count": 47,
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "article_008",
+      "title": "Cursor makes its biggest India push yet ahead of SpaceX acquisition with localized pricing",
+      "url": "https://techcrunch.com/2026/07/27/cursor-makes-its-biggest-india-push-yet-ahead-of-spacex-acquisition-with-localized-pricing/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_009",
+      "title": "Anthropic’s Dario Amodei responds: doesn’t oppose open-weight models, but fears Chinese AI",
+      "url": "https://techcrunch.com/2026/07/27/anthropics-dario-amodei-responds-doesnt-oppose-open-weight-models-but-fears-chinese-ai/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_010",
+      "title": "Satya Nadella says companies that trust one AI for everything may not survive",
+      "url": "https://techcrunch.com/2026/07/27/satya-nadella-says-companies-that-trust-one-ai-for-everything-may-not-survive/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_011",
+      "title": "PSA: Your Claude shared chats and Artifacts may have ended up on Google",
+      "url": "https://techcrunch.com/2026/07/27/psa-your-claude-shared-chats-and-artifacts-may-have-ended-up-on-google/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_012",
+      "title": "Microsoft launches its first cybersecurity model, plus a new agentic cybersecurity system",
+      "url": "https://techcrunch.com/2026/07/27/microsoft-launches-its-first-cyber-model-and-a-new-agentic-cybersecurity-system/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, Клод. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "archived_at": "2026-07-28T10:56:04.341294+00:00",
+  "run_dir": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-27/v1_qwen",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-27--v1_qwen.svg"
+}

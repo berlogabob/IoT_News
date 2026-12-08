@@ -1,0 +1,64 @@
+{
+  "episode_id": "2026-07-29--v1_qwen",
+  "news_date": "2026-07-29",
+  "version": "v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "language": "ru",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tts_provider": "qwen",
+  "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "llm_model": "hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-29--v1_qwen.mp3",
+  "duration_sec": 949.76,
+  "segment_count": 47,
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "article_008",
+      "title": "Microsoft is openly competing with OpenAI, Anthropic more than ever",
+      "url": "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_009",
+      "title": "Mark Zuckerberg predicts that billions of people will have personal AI agents in five years",
+      "url": "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_010",
+      "title": "Microsoft logs $3.2B from Anthropic investment, but OpenAI was a mixed bag",
+      "url": "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_011",
+      "title": "Zuckerberg says Meta’s enterprise AI opportunity extends beyond agents",
+      "url": "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_012",
+      "title": "Discover what’s next for AI, from the SaaS reckoning to the agent security gap, at TechCrunch Disrupt 2026",
+      "url": "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Майкрософт, Антропик, Опен-Эй-Ай. В новости упоминается сумма: 3.2 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "archived_at": "2026-07-30T05:32:16.877774+00:00",
+  "run_dir": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-29/v1_qwen",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-29--v1_qwen.svg"
+}

@@ -1,0 +1,64 @@
+{
+  "episode_id": "2026-07-22--v1_qwen",
+  "news_date": "2026-07-22",
+  "version": "v1_qwen",
+  "title": "Ежедневный обзор IoT и AI",
+  "language": "ru",
+  "hosts": [
+    "host_maksim",
+    "host_anna"
+  ],
+  "guest": "expert_ai",
+  "tts_provider": "qwen",
+  "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "llm_model": "hf.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF:Q4_K_M",
+  "audio_file": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/audio/2026-07-22--v1_qwen.mp3",
+  "duration_sec": 926.8,
+  "segment_count": 47,
+  "source_count": 5,
+  "sources": [
+    {
+      "source_id": "article_008",
+      "title": "After shocking quarter, IBM insists that AI isn’t killing the mainframe",
+      "url": "https://techcrunch.com/2026/07/22/after-shocking-quarter-ibm-insists-that-ai-isnt-killing-the-mainframe/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_009",
+      "title": "Google justifies its massive AI spending with a booming cloud business",
+      "url": "https://techcrunch.com/2026/07/22/google-justifies-its-massive-ai-spending-with-a-booming-cloud-business/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_010",
+      "title": "Treasury threatens sanctions after White House claims Moonshot distilled Anthropic’s Fable",
+      "url": "https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_011",
+      "title": "How OpenAI’s human mistake led to the AI-powered hack on Hugging Face",
+      "url": "https://techcrunch.com/2026/07/22/how-an-openais-human-mistake-led-to-the-ai-powered-hack-on-hugging-face/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    },
+    {
+      "source_id": "article_012",
+      "title": "Travis Kalanick’s robotics company raises $1.7B, led by a16z",
+      "url": "https://techcrunch.com/2026/07/22/travis-kalanicks-robotics-company-raises-1-7b-led-by-a16z/",
+      "category": "ai",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Гугл, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Антропик. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай, эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. В новости упоминается сумма: 1.7 миллиардов долларов. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "techcrunch_ai"
+  ],
+  "archived_at": "2026-07-23T05:21:23.241674+00:00",
+  "run_dir": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-22/v1_qwen",
+  "cover_image": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-22--v1_qwen.svg"
+}

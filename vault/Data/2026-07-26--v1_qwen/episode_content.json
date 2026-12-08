@@ -1,0 +1,301 @@
+{
+  "episode_id": "2026-07-26--v1_qwen",
+  "news_date": "2026-07-26",
+  "title": "Ежедневный обзор IoT и AI",
+  "skipped_repeat_count": 17,
+  "skipped_repeats": [
+    {
+      "source_id": "article_001",
+      "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_002",
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_003",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_004",
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_005",
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "previous_episode_ids": [
+        "2026-06-22--p5_trial_01"
+      ]
+    },
+    {
+      "source_id": "article_006",
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_007",
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "previous_episode_ids": [
+        "2026-06-30--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_011",
+      "title": "Monday.com is the latest tech company to blame AI for layoffs — here are 20 others",
+      "previous_episode_ids": [
+        "2026-07-25--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_012",
+      "title": "One fallen power line exposed a growing AI data center problem. Here’s how to fix it.",
+      "previous_episode_ids": [
+        "2026-07-25--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_013",
+      "title": "I tried out OpenAI’s new AI keypad — which will be fun for some coders and slightly mystifying to everyone else",
+      "previous_episode_ids": [
+        "2026-07-24--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_014",
+      "title": "Prentis, new AI lab co-founded by Reid Hoffman, Mark Pincus in talks to raise $100M",
+      "previous_episode_ids": [
+        "2026-07-24--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_015",
+      "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
+      "previous_episode_ids": [
+        "2026-07-24--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_016",
+      "title": "Anthropic launches Opus 5",
+      "previous_episode_ids": [
+        "2026-07-24--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_017",
+      "title": "As US weighs response to Chinese AI, industry urges against broad open-weight restrictions",
+      "previous_episode_ids": [
+        "2026-07-24--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_018",
+      "title": "Bluesky’s AI assistant Attie expands into an open social research tool",
+      "previous_episode_ids": [
+        "2026-07-25--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_019",
+      "title": "‘AI communism’, rogue models, and the why Kimi K3 spooked Wall Street",
+      "previous_episode_ids": [
+        "2026-07-25--v1_qwen"
+      ]
+    },
+    {
+      "source_id": "article_020",
+      "title": "OpenAI’s new voice mode makes it to the ChatGPT desktop app",
+      "previous_episode_ids": [
+        "2026-07-25--v1_qwen"
+      ]
+    }
+  ],
+  "status": "ready",
+  "summary_200_words": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы. Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+  "tags": [
+    "ai",
+    "iot",
+    "iot_business_news",
+    "techcrunch_ai"
+  ],
+  "cover": {
+    "placeholder": "vault/Assets/covers/placeholder.svg",
+    "prompt": "Square podcast cover for a Russian IoT and AI news episode. Topics: ai, iot, iot_business_news, techcrunch_ai. Clean modern tech editorial style.",
+    "source_images": [],
+    "downloaded_source_images": [],
+    "generated_cover": "/Users/berloga/Documents/GitHub/IoT_News/vault/Assets/covers/2026-07-26--v1_qwen.svg",
+    "archive_cover": "/Users/berloga/Documents/GitHub/IoT_News/data/runs/2026-07-26/v1_qwen/archive/cover.svg",
+    "cover_source": "placeholder"
+  },
+  "items": [
+    {
+      "source_id": "article_008",
+      "fingerprint": "81a7106a01095442",
+      "title_key": "are brain waves the next unlock for physical ai",
+      "topic_key": "are brain waves the next unlock for physical ai",
+      "title": "Are brain waves the next unlock for physical AI?",
+      "url": "https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Are brain waves the next unlock for physical AI?",
+          "url": "https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Forget YouTube videos—frontier physical AI models need multiple camera angles, dense annotation, and soon, brain wave readings.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_009",
+      "fingerprint": "cd03ad1bc0498f21",
+      "title_key": "making sense of the panic over chinese ai",
+      "topic_key": "making sense of the panic over chinese ai",
+      "title": "Making sense of the panic over Chinese AI",
+      "url": "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Making sense of the panic over Chinese AI",
+          "url": "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "эй-ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "On the latest episode of Equity, we discussed why Moonshot AI's Kimi seemed to panic Silicon Valley and Wall Street.",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: эй-ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_010",
+      "fingerprint": "8fa0d5fa5bb953d4",
+      "title_key": "hugging face ceo calls for radical transparency after unprecedented openai hack",
+      "topic_key": "hugging face ceo calls for radical transparency after unprecedented openai hack",
+      "title": "Hugging Face CEO calls for ‘radical transparency’ after ‘unprecedented’ OpenAI hack",
+      "url": "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "proof_links": [
+        {
+          "title": "Hugging Face CEO calls for ‘radical transparency’ after ‘unprecedented’ OpenAI hack",
+          "url": "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "tags": [
+        "ai",
+        "techcrunch_ai"
+      ],
+      "entities": [
+        "Опен-Эй-Ай"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "\"The first autonomous agent cyberattack is an unprecedented event. It deserves an unprecedented response!\"",
+      "tts_text": "Новость из сферы искусственного интеллекта. Главные участники: Опен-Эй-Ай. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_021",
+      "fingerprint": "bd7bee9097c508d9",
+      "title_key": "connected vehicle supply chains enter a new era of regulatory risk",
+      "topic_key": "connected vehicle supply chains enter a era of regulatory risk",
+      "title": "Connected Vehicle Supply Chains Enter a New Era of Regulatory Risk",
+      "url": "https://iotbusinessnews.com/2026/07/24/connected-vehicle-supply-chains-enter-a-new-era-of-regulatory-risk/",
+      "source": "IoT Business News",
+      "category": "iot",
+      "proof_links": [
+        {
+          "title": "Connected Vehicle Supply Chains Enter a New Era of Regulatory Risk",
+          "url": "https://iotbusinessnews.com/2026/07/24/connected-vehicle-supply-chains-enter-a-new-era-of-regulatory-risk/",
+          "source": "IoT Business News"
+        }
+      ],
+      "tags": [
+        "iot_business_news",
+        "iot"
+      ],
+      "entities": [
+        "ай-о-ти"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "US rules on connected vehicle technologies now require automakers to monitor hardware and software origins, adding regulatory risk and complexity to supply chains and impacting global automotive design and supplier decisions. The post Connected Vehicle Supply Chains Enter a New Era of Regulatory Risk appeared first on IoT Business News.",
+      "tts_text": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    },
+    {
+      "source_id": "article_022",
+      "fingerprint": "79f2f348022b4384",
+      "title_key": "how connected access systems are reshaping the future of commercial buildings",
+      "topic_key": "how connected access systems are reshaping the future of commercial buildings",
+      "title": "How Connected Access Systems Are Reshaping the Future of Commercial Buildings",
+      "url": "https://iotbusinessnews.com/2026/07/23/how-connected-access-systems-are-reshaping-the-future-of-commercial-buildings/",
+      "source": "IoT Business News",
+      "category": "iot",
+      "proof_links": [
+        {
+          "title": "How Connected Access Systems Are Reshaping the Future of Commercial Buildings",
+          "url": "https://iotbusinessnews.com/2026/07/23/how-connected-access-systems-are-reshaping-the-future-of-commercial-buildings/",
+          "source": "IoT Business News"
+        }
+      ],
+      "tags": [
+        "iot_business_news",
+        "iot"
+      ],
+      "entities": [
+        "ай-о-ти"
+      ],
+      "memory_status": "new",
+      "previous_episode_ids": [],
+      "short_summary": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "cleaned_text": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "source_summary": "Connected access systems are revolutionizing commercial buildings by linking doors, credentials, and software to improve safety, convenience, and operational insights for building managers, tenants, and visitors. The post How Connected Access Systems Are Reshaping the Future of Commercial Buildings appeared first on IoT Business News.",
+      "tts_text": "Новость из сферы интернета вещей. Главные участники: ай-о-ти. Суть для слушателя: компании ускоряют продукты и инфраструктуру, потому что рынок требует больше автоматизации и меньше ручной работы.",
+      "image_candidates": []
+    }
+  ]
+}

@@ -9,3 +9,6 @@ qwen3-tts-vd/test*.wav
 qwen3-tts-vd/data/voice_refs_batch_*/
 qwen3-tts-vd/data/voice_refs?_batch_03/
 graphify-out/cache/
+/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*.txt
+tests/test_STT/*.wav
+tests/test_STT/*.aac
